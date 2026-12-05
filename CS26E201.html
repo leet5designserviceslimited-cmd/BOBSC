@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Swimming Results - Open/Male 200m IM</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .logo-container {
+            flex: 0 0 200px;
+        }
+        .logo-container img {
+            width: 200px;
+            height: 100px;
+            object-fit: contain;
+            display: block;
+        }
+        .search-container {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .search-box {
+            width: 100%;
+            padding: 12px 20px;
+            font-size: 16px;
+            border: 2px solid #3498db;
+            border-radius: 25px;
+            outline: none;
+            transition: border-color 0.3s;
+            box-sizing: border-box;
+        }
+        .search-box:focus {
+            border-color: #2980b9;
+        }
+        .search-info {
+            margin-top: 10px;
+            color: #7f8c8d;
+            font-size: 14px;
+            text-align: center;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            background-color: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+        }
+        .results-container {
+            background-color: white;
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th {
+            background-color: #A40000;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+        .position {
+            font-weight: bold;
+            color: #3498db;
+        }
+        .dq {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .highlight {
+            background-color: #fff59d !important;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+            }
+            .logo-container {
+                flex: 0 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="logo-container">
+            <img src="https://boroughofbarnsleysc.weebly.com/uploads/1/0/7/3/107339119/published/bobsc-christmas-sprint_4.png" alt="Logo">
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchBox" class="search-box" placeholder="Search for swimmer name or club..." oninput="searchResults()">
+            <div class="search-info" id="searchInfo">Type to search and highlight results</div>
+        </div>
+    </div>
+    
+    <h1>Open/Male 200m IM</h1>
+
+    <h2>9 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">1 &#127941;</td><td>Ryan DRINKALL</td><td>Co Leeds</td><td>3:45.05</td></tr>
+                    <tr><td class="position">2 &#127941;</td><td>Sebastian BLOOMFIELD</td><td>Co Leeds</td><td>3:49.33</td></tr>
+                    <tr><td class="position">3 &#127941;</td><td>Bailey HUNT</td><td>Co Leeds</td><td>4:02.03</td></tr>
+                    <tr><td class="position">4 &#127941;</td><td>Alexander LUMLEY</td><td>Co Leeds</td><td>4:12.34</td></tr>
+                </table>
+    </div>
+
+    <h2>10 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Oscar SPENCE</td><td>Bo Barnsley</td><td>3:24.69</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Marcus PICKARD</td><td>Co Leeds</td><td>3:31.93</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Ted TROUSDALE</td><td>Co Leeds</td><td>3:37.73</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Liam GORDOIS</td><td>Co Leeds</td><td>3:39.94</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Zach DYSON</td><td>Sheffield C</td><td>3:41.25</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>James ENNIS</td><td>Bo Barnsley</td><td>3:42.08</td></tr>
+                    <tr><td class="position"></td><td>Wilbur GIBSON</td><td>Co Leeds</td><td><span class="dq">DQ T</span></td></tr>
+                </table>
+    </div>
+
+    <h2>11 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Noah BEDFORD COLLINS</td><td>Co Leeds</td><td>3:10.32</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Oliver REED</td><td>Co Leeds</td><td>3:12.50</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Rowan SCHOFIELD</td><td>Sheffield C</td><td>3:13.02</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Eric TUCKER-BROBBIN</td><td>Bury & Elton</td><td>3:18.09</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Samuel MCLARKEY</td><td>Co Leeds</td><td>3:20.30</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Echika OJEMENI</td><td>Sheffield C</td><td>3:54.82</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Alfie BARRETT</td><td>Bo Barnsley</td><td>4:07.46</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>B PURSGLOVE KEARNS</td><td>Bury & Elton</td><td>4:29.05</td></tr>
+                </table>
+    </div>
+
+    <h2>12 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Aiden DRIVER</td><td>Bo Barnsley</td><td>2:39.47</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Harley KIDD</td><td>Edlington</td><td>2:53.98</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>James NEEDHAM</td><td>Edlington</td><td>2:55.39</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Elias BAYARRI</td><td>Sheffield C</td><td>2:55.57</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Oliver SAHMAN</td><td>Edlington</td><td>2:58.97</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Jenson HAMILTON</td><td>Skipton</td><td>3:01.70</td></tr>
+                    <tr><td class="position">A7</td><td>Harlo GARRAWAY</td><td>Adwick</td><td>3:09.91</td></tr>
+                    <tr><td class="position">A8</td><td>Henry ROLLINGS</td><td>Co Leeds</td><td>3:10.94</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Louie CHADWICK</td><td>Chapeltown</td><td>3:23.10</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Charlie MCLEAN</td><td>Bo Barnsley</td><td>3:31.60</td></tr>
+                    <tr><td class="position"></td><td>Zach WOOLFENDEN</td><td>Bo Barnsley</td><td><span class="dq">DNC</span></td></tr>
+                    <tr><td class="position"></td><td>Oakley FORD</td><td>Knottingley</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <h2>13 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>William BARNES</td><td>Skipton</td><td>2:31.33</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Felix ROBERTSON</td><td>Sheffield C</td><td>2:48.34</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Harry TROUSDALE</td><td>Co Leeds</td><td>2:51.11</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Charlie MACFADYEN</td><td>Co Leeds</td><td>2:58.14</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Nathaniel RUANE</td><td>Spenborough</td><td>2:58.20</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Jesse PEASE</td><td>Settle Srays</td><td>3:02.39</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Denis-Marco SAVA</td><td>Adwick</td><td>3:03.78</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Albert HARRISON</td><td>Sheffield C</td><td>3:16.98</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Akhil BALASA</td><td>Sheffield C</td><td>3:21.22</td></tr>
+                    <tr><td class="position">B7</td><td>Henry DIXON</td><td>Skipton</td><td>3:31.67</td></tr>
+                    <tr><td class="position">B8</td><td>Keaton-James HALL</td><td>Bo Barnsley</td><td>3:34.75</td></tr>
+                    <tr><td class="position"></td><td>Isaac ROBINSON</td><td>Sheffield C</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <h2>14 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Oscar BUCKLEY</td><td>Bo Barnsley</td><td>2:46.76</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Toby MITCHELL</td><td>Sheffield C</td><td>2:49.00</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Charlie PIKE</td><td>Bury & Elton</td><td>2:53.73</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Lucas ACHILLES-ARNS</td><td>South Axholm</td><td>3:09.36</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Zack MAHOVO</td><td>Bo Barnsley</td><td>3:14.10</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Samuel WORDEN</td><td>Settle Srays</td><td>3:19.20</td></tr>
+                    <tr><td class="position"></td><td>Oliver TAYLOR</td><td>Dronfield</td><td><span class="dq">DNC</span></td></tr>
+                    <tr><td class="position"></td><td>Isaac WHITFIELD</td><td>Spenborough</td><td><span class="dq">DQ SL  3L</span></td></tr>
+                </table>
+    </div>
+
+    <h2>15/16 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Axel ROBINSON</td><td>Sheffield C</td><td>2:22.34</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Joshua GUY</td><td>Bo Barnsley</td><td>2:26.19</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Harry AUSTIN</td><td>Bo Barnsley</td><td>2:26.95</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Russell GREEN</td><td>Bo Barnsley</td><td>2:39.64</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Noah DYSON</td><td>Sheffield C</td><td>2:44.29</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Oliver SAVILLE</td><td>Bury & Elton</td><td>2:57.88</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Alex OTTEWELL</td><td>Adwick</td><td>3:01.94</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Eryk MALICKI</td><td>Bo Barnsley</td><td>3:04.90</td></tr>
+                    <tr><td class="position"></td><td>Jamie BELL</td><td>Adwick</td><td><span class="dq">DQ ST</span></td></tr>
+                </table>
+    </div>
+
+    <h2>17 Yrs/Over Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Daniel CHENERY</td><td>Sheffield C</td><td>2:33.40</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Daniel JONES</td><td>Sheffield C</td><td>2:33.51</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Oliver AUSTIN</td><td>Bo Barnsley</td><td>2:37.30</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Riley SYKES</td><td>Bo Barnsley</td><td>2:39.76</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Ashton WOOLLER</td><td>Bo Barnsley</td><td>3:04.74</td></tr>
+                </table>
+    </div>
+
+    <script>
+        function searchResults() {
+            const searchTerm = document.getElementById('searchBox').value.trim().toLowerCase();
+            const searchInfo = document.getElementById('searchInfo');
+            const rows = document.querySelectorAll('.results-container table tr');
+            let matchCount = 0;
+
+            rows.forEach(row => {
+                row.classList.remove('highlight');
+
+                if (!searchTerm) {
+                    return;
+                }
+
+                const cells = row.querySelectorAll('td');
+                if (cells.length < 3) {
+                    return;
+                }
+
+                const name = cells[1].textContent.toLowerCase();
+                const club = cells[2].textContent.toLowerCase();
+
+                if (name.includes(searchTerm) || club.includes(searchTerm)) {
+                    row.classList.add('highlight');
+                    matchCount++;
+                }
+            });
+
+            if (!searchTerm) {
+                searchInfo.textContent = 'Type to search and highlight results';
+            } else if (matchCount === 0) {
+                searchInfo.textContent = 'No matching results found';
+            } else if (matchCount === 1) {
+                searchInfo.textContent = 'Found 1 matching result';
+            } else {
+                searchInfo.textContent = `Found ${matchCount} matching results`;
+            }
+        }
+    </script>
+</body>
+</html>
