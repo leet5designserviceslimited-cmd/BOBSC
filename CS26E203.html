@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Swimming Results - Open/Male 50m Backstroke</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .logo-container {
+            flex: 0 0 200px;
+        }
+        .logo-container img {
+            width: 200px;
+            height: 100px;
+            object-fit: contain;
+            display: block;
+        }
+        .search-container {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .search-box {
+            width: 100%;
+            padding: 12px 20px;
+            font-size: 16px;
+            border: 2px solid #3498db;
+            border-radius: 25px;
+            outline: none;
+            transition: border-color 0.3s;
+            box-sizing: border-box;
+        }
+        .search-box:focus {
+            border-color: #2980b9;
+        }
+        .search-info {
+            margin-top: 10px;
+            color: #7f8c8d;
+            font-size: 14px;
+            text-align: center;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            background-color: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+        }
+        .results-container {
+            background-color: white;
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th {
+            background-color: #A40000;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+        .position {
+            font-weight: bold;
+            color: #3498db;
+        }
+        .dq {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .highlight {
+            background-color: #fff59d !important;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+            }
+            .logo-container {
+                flex: 0 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="logo-container">
+            <img src="https://boroughofbarnsleysc.weebly.com/uploads/1/0/7/3/107339119/published/bobsc-christmas-sprint_4.png" alt="Logo">
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchBox" class="search-box" placeholder="Search for swimmer name or club..." oninput="searchResults()">
+            <div class="search-info" id="searchInfo">Type to search and highlight results</div>
+        </div>
+    </div>
+    
+    <h1>Open/Male 50m Backstroke</h1>
+
+    <h2>9 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">1 &#127941;</td><td>Sebastian BLOOMFIELD</td><td>Co Leeds</td><td>45.24</td></tr>
+                    <tr><td class="position">2 &#127941;</td><td>Niall NEARY</td><td>Bury & Elton</td><td>47.74</td></tr>
+                    <tr><td class="position">3 &#127941;</td><td>Ryan DRINKALL</td><td>Co Leeds</td><td>49.05</td></tr>
+                    <tr><td class="position">4 &#127941;</td><td>Bailey HUNT</td><td>Co Leeds</td><td>53.59</td></tr>
+                    <tr><td class="position">5 &#127941;</td><td>Tommy WHITTINGTON</td><td>Edlington</td><td>53.63</td></tr>
+                    <tr><td class="position">6 &#127941;</td><td>Mason HESFORD-HOLGATE</td><td>Co Leeds</td><td>54.72</td></tr>
+                    <tr><td class="position">7</td><td>Alexander LUMLEY</td><td>Co Leeds</td><td>58.05</td></tr>
+                    <tr><td class="position">8</td><td>Toby HARRISON</td><td>South Axholm</td><td>1:00.71</td></tr>
+                </table>
+    </div>
+
+    <h2>10 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Marcus PICKARD</td><td>Co Leeds</td><td>41.50</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Oscar SPENCE</td><td>Bo Barnsley</td><td>43.63</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Liam GORDOIS</td><td>Co Leeds</td><td>44.64</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Wilbur GIBSON</td><td>Co Leeds</td><td>44.73</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Niall BIGGANE</td><td>Sheffield C</td><td>45.19</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Hunter WALKER</td><td>Adwick</td><td>46.29</td></tr>
+                    <tr><td class="position">A7</td><td>Zach DYSON</td><td>Sheffield C</td><td>47.45</td></tr>
+                    <tr><td class="position">A8</td><td>James ENNIS</td><td>Bo Barnsley</td><td>48.09</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Rudy DRAKE</td><td>Sheffield C</td><td>48.60</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Oliver GRAY</td><td>South Axholm</td><td>48.66</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Ted TROUSDALE</td><td>Co Leeds</td><td>51.63</td></tr>
+                </table>
+    </div>
+
+    <h2>11 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Noah BEDFORD COLLINS</td><td>Co Leeds</td><td>40.53</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Harry TAYLOR</td><td>Dronfield</td><td>42.15</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Oliver REED</td><td>Co Leeds</td><td>42.97</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Echika OJEMENI</td><td>Sheffield C</td><td>47.81</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Alfie BARRETT</td><td>Bo Barnsley</td><td>51.36</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>B PURSGLOVE KEARNS</td><td>Bury & Elton</td><td>59.28</td></tr>
+                </table>
+    </div>
+
+    <h2>12 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Jenson HAMILTON</td><td>Skipton</td><td>35.81</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Aiden DRIVER</td><td>Bo Barnsley</td><td>35.82</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Daniel CARTER</td><td>Bury & Elton</td><td>37.97</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Harlo GARRAWAY</td><td>Adwick</td><td>38.98</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>James NEEDHAM</td><td>Edlington</td><td>39.28</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Ryan PIERCE</td><td>Settle Srays</td><td>40.04</td></tr>
+                    <tr><td class="position">A7</td><td>Charlie MCLEAN</td><td>Bo Barnsley</td><td>40.71</td></tr>
+                    <tr><td class="position">A8</td><td>Henry ROLLINGS</td><td>Co Leeds</td><td>41.55</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Austin GARRETTY</td><td>Chapeltown</td><td>47.53</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>James SEATON</td><td>Adwick</td><td>48.39</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Zack JENKINSON</td><td>Edlington</td><td>50.28</td></tr>
+                    <tr><td class="position"></td><td>Zach WOOLFENDEN</td><td>Bo Barnsley</td><td><span class="dq">DNC</span></td></tr>
+                    <tr><td class="position"></td><td>Elias BAYARRI</td><td>Sheffield C</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <h2>13 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Isaac ROBINSON</td><td>Sheffield C</td><td>33.17</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Felix ROBERTSON</td><td>Sheffield C</td><td>35.85</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Seth STANLEY</td><td>Bo Barnsley</td><td>36.73</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Daniel SMITH</td><td>Chapeltown</td><td>36.79</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Charlie BOOTH</td><td>Bo Barnsley</td><td>37.10</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Charlie MACFADYEN</td><td>Co Leeds</td><td>37.25</td></tr>
+                    <tr><td class="position">A7</td><td>Noah BURKILL</td><td>Armthorpe</td><td>37.34</td></tr>
+                    <tr><td class="position">A8</td><td>Lewis MCGLADE</td><td>Spenborough</td><td>38.09</td></tr>
+                    <tr><td class="position">A9</td><td>Harry TROUSDALE</td><td>Co Leeds</td><td>38.28</td></tr>
+                    <tr><td class="position">A10</td><td>Jesse PEASE</td><td>Settle Srays</td><td>38.71</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Harvey BLACKBURN</td><td>Co Leeds</td><td>40.35</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Albert HARRISON</td><td>Sheffield C</td><td>41.64</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Akhil BALASA</td><td>Sheffield C</td><td>42.28</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Henry DIXON</td><td>Skipton</td><td>46.32</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Keaton-James HALL</td><td>Bo Barnsley</td><td>47.49</td></tr>
+                </table>
+    </div>
+
+    <h2>14 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Ashton SEDDON</td><td>Bury & Elton</td><td>33.62</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>James CADOGAN</td><td>Bury & Elton</td><td>34.76</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Mikayeel RAMZAN</td><td>Sheffield C</td><td>35.50</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Oscar BUCKLEY</td><td>Bo Barnsley</td><td>35.74</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Joseph STAFFORD</td><td>South Axholm</td><td>40.06</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Samuel WORDEN</td><td>Settle Srays</td><td>40.99</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Lucas ACHILLES-ARNS</td><td>South Axholm</td><td>41.10</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Isaac WHITFIELD</td><td>Spenborough</td><td>43.59</td></tr>
+                </table>
+    </div>
+
+    <h2>15/16 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Lucas MORTON</td><td>Bo Barnsley</td><td>30.46</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Elliott MAYERS</td><td>Chapeltown</td><td>30.87</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Harry AUSTIN</td><td>Bo Barnsley</td><td>31.26</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Joshua GUY</td><td>Bo Barnsley</td><td>31.73</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Oliver HILL</td><td>Chapeltown</td><td>31.92</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Archie HILL</td><td>Chapeltown</td><td>32.03</td></tr>
+                    <tr><td class="position">A7</td><td>Russell GREEN</td><td>Bo Barnsley</td><td>33.50</td></tr>
+                    <tr><td class="position">A8</td><td>Elliot ALESBROOK</td><td>Sheffield C</td><td>33.55</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Lucas TAYLOR</td><td>Adwick</td><td>35.00</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Jamie BELL</td><td>Adwick</td><td>35.37</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Jacob ZIOLKOWSKI</td><td>Bo Barnsley</td><td>35.88</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Alex OTTEWELL</td><td>Adwick</td><td>37.81</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Eryk MALICKI</td><td>Bo Barnsley</td><td>39.76</td></tr>
+                    <tr><td class="position"></td><td>Noah DYSON</td><td>Sheffield C</td><td><span class="dq">DNC</span></td></tr>
+                    <tr><td class="position"></td><td>Ryan WALKER</td><td>Bury & Elton</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <h2>17 Yrs/Over Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Ralphie SHORE</td><td>Bury & Elton</td><td>28.65</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Oliver CARTER</td><td>Bury & Elton</td><td>29.17</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Daniel CHENERY</td><td>Sheffield C</td><td>30.11</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Daniel JONES</td><td>Sheffield C</td><td>31.11</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>William CARTER</td><td>Bury & Elton</td><td>31.11</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Abdullah MOKHLISSE</td><td>Chapeltown</td><td>32.91</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Riley SYKES</td><td>Bo Barnsley</td><td>34.05</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Ashton WOOLLER</td><td>Bo Barnsley</td><td>40.60</td></tr>
+                    <tr><td class="position"></td><td>Elliott POPELIER</td><td>Bury & Elton</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <script>
+        function searchResults() {
+            const searchTerm = document.getElementById('searchBox').value.trim().toLowerCase();
+            const searchInfo = document.getElementById('searchInfo');
+            const rows = document.querySelectorAll('.results-container table tr');
+            let matchCount = 0;
+
+            rows.forEach(row => {
+                row.classList.remove('highlight');
+
+                if (!searchTerm) {
+                    return;
+                }
+
+                const cells = row.querySelectorAll('td');
+                if (cells.length < 3) {
+                    return;
+                }
+
+                const name = cells[1].textContent.toLowerCase();
+                const club = cells[2].textContent.toLowerCase();
+
+                if (name.includes(searchTerm) || club.includes(searchTerm)) {
+                    row.classList.add('highlight');
+                    matchCount++;
+                }
+            });
+
+            if (!searchTerm) {
+                searchInfo.textContent = 'Type to search and highlight results';
+            } else if (matchCount === 0) {
+                searchInfo.textContent = 'No matching results found';
+            } else if (matchCount === 1) {
+                searchInfo.textContent = 'Found 1 matching result';
+            } else {
+                searchInfo.textContent = `Found ${matchCount} matching results`;
+            }
+        }
+    </script>
+</body>
+</html>
