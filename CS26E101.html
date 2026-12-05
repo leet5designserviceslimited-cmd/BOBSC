@@ -122,7 +122,7 @@
             <img src="https://boroughofbarnsleysc.weebly.com/uploads/1/0/7/3/107339119/published/bobsc-christmas-sprint_4.png" alt="Logo">
         </div>
         <div class="search-container">
-            <input type="text" id="searchBox" class="search-box" placeholder="Search for swimmer name or club..." onkeyup="searchResults()">
+            <input type="text" id="searchBox" class="search-box" placeholder="Search for swimmer name or club..." oninput="searchResults()">
             <div class="search-info" id="searchInfo">Type to search and highlight results</div>
         </div>
     </div>
@@ -278,5 +278,44 @@
                 </table>
     </div>
 
+    <script>
+        function searchResults() {
+            const searchTerm = document.getElementById('searchBox').value.trim().toLowerCase();
+            const searchInfo = document.getElementById('searchInfo');
+            const rows = document.querySelectorAll('.results-container table tr');
+            let matchCount = 0;
+
+            rows.forEach(row => {
+                row.classList.remove('highlight');
+
+                if (!searchTerm) {
+                    return;
+                }
+
+                const cells = row.querySelectorAll('td');
+                if (cells.length < 3) {
+                    return;
+                }
+
+                const name = cells[1].textContent.toLowerCase();
+                const club = cells[2].textContent.toLowerCase();
+
+                if (name.includes(searchTerm) || club.includes(searchTerm)) {
+                    row.classList.add('highlight');
+                    matchCount++;
+                }
+            });
+
+            if (!searchTerm) {
+                searchInfo.textContent = 'Type to search and highlight results';
+            } else if (matchCount === 0) {
+                searchInfo.textContent = 'No matching results found';
+            } else if (matchCount === 1) {
+                searchInfo.textContent = 'Found 1 matching result';
+            } else {
+                searchInfo.textContent = `Found ${matchCount} matching results`;
+            }
+        }
+    </script>
 </body>
 </html>
