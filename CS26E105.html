@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Swimming Results - Female 50m Breaststroke</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .logo-container {
+            flex: 0 0 200px;
+        }
+        .logo-container img {
+            width: 200px;
+            height: 100px;
+            object-fit: contain;
+            display: block;
+        }
+        .search-container {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .search-box {
+            width: 100%;
+            padding: 12px 20px;
+            font-size: 16px;
+            border: 2px solid #3498db;
+            border-radius: 25px;
+            outline: none;
+            transition: border-color 0.3s;
+            box-sizing: border-box;
+        }
+        .search-box:focus {
+            border-color: #2980b9;
+        }
+        .search-info {
+            margin-top: 10px;
+            color: #7f8c8d;
+            font-size: 14px;
+            text-align: center;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            background-color: #ecf0f1;
+            padding: 10px;
+            border-left: 5px solid #3498db;
+        }
+        .results-container {
+            background-color: white;
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th {
+            background-color: #A40000;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+        .position {
+            font-weight: bold;
+            color: #3498db;
+        }
+        .dq {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .highlight {
+            background-color: #fff59d !important;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+            }
+            .logo-container {
+                flex: 0 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="logo-container">
+            <img src="https://boroughofbarnsleysc.weebly.com/uploads/1/0/7/3/107339119/published/bobsc-christmas-sprint_4.png" alt="Logo">
+        </div>
+        <div class="search-container">
+            <input type="text" id="searchBox" class="search-box" placeholder="Search for swimmer name or club..." oninput="searchResults()">
+            <div class="search-info" id="searchInfo">Type to search and highlight results</div>
+        </div>
+    </div>
+    
+    <h1>Female 50m Breaststroke</h1>
+
+    <h2>9 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">1 &#127941;</td><td>Diana VALKO</td><td>Co Leeds</td><td>51.74</td></tr>
+                    <tr><td class="position">2 &#127941;</td><td>Kitty KIRKLEY</td><td>Co Leeds</td><td>52.52</td></tr>
+                    <tr><td class="position">3 &#127941;</td><td>Elizabeth HARRISON</td><td>Sheffield C</td><td>53.45</td></tr>
+                    <tr><td class="position">4 &#127941;</td><td>Hattie SHERWOOD</td><td>South Axholm</td><td>53.56</td></tr>
+                    <tr><td class="position">5 &#127941;</td><td>Thea SAXBY</td><td>Chapeltown</td><td>56.75</td></tr>
+                    <tr><td class="position">6 &#127941;</td><td>Thea SMITH</td><td>Sheffield C</td><td>58.37</td></tr>
+                    <tr><td class="position">7</td><td>Quinn BELTON</td><td>South Axholm</td><td>59.12</td></tr>
+                    <tr><td class="position">8</td><td>Charlotte COOKE</td><td>Co Leeds</td><td>1:00.22</td></tr>
+                    <tr><td class="position">9</td><td>Ava MUSTHER</td><td>Co Leeds</td><td>1:03.28</td></tr>
+                    <tr><td class="position">10</td><td>Keira GRAHAM</td><td>Co Leeds</td><td>1:04.01</td></tr>
+                    <tr><td class="position">11</td><td>Piper WOODCOCK</td><td>Settle Srays</td><td>1:05.79</td></tr>
+                    <tr><td class="position">12</td><td>Sophie SAHMAN</td><td>Edlington</td><td>1:12.42</td></tr>
+                    <tr><td class="position"></td><td>Phoebe BINDLOSS</td><td>Co Leeds</td><td><span class="dq">DNC</span></td></tr>
+                    <tr><td class="position"></td><td>Ruby WHITEHEAD</td><td>Co Leeds</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <h2>10 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Suraya KAYA</td><td>Co Leeds</td><td>45.58</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Pixie GRAHAM</td><td>Settle Srays</td><td>48.79</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Isla BLACKBURN</td><td>Co Leeds</td><td>49.72</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Holly BROWN</td><td>Co Leeds</td><td>50.06</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Eva ZIOLKOWSKI</td><td>Bo Barnsley</td><td>50.16</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Edie BARKER</td><td>Co Leeds</td><td>50.63</td></tr>
+                    <tr><td class="position">A7</td><td>Phoebe WHARTON</td><td>Co Leeds</td><td>51.37</td></tr>
+                    <tr><td class="position">A8</td><td>Charlotte BROWN</td><td>South Axholm</td><td>51.98</td></tr>
+                    <tr><td class="position">A9</td><td>Ayla RAWLINSON</td><td>Bury & Elton</td><td>52.85</td></tr>
+                    <tr><td class="position">A10</td><td>Savanah KILROY</td><td>Bury & Elton</td><td>52.99</td></tr>
+                    <tr><td class="position">A11</td><td>Sophie MAIDEN</td><td>Sheffield C</td><td>53.46</td></tr>
+                    <tr><td class="position">A12</td><td>Nora CULLUM</td><td>Co Leeds</td><td>53.69</td></tr>
+                    <tr><td class="position">A13</td><td>Erin SKIDMORE</td><td>Chapeltown</td><td>54.91</td></tr>
+                    <tr><td class="position">A14</td><td>Evelyn HASKINS</td><td>Co Leeds</td><td>55.15</td></tr>
+                    <tr><td class="position">A15</td><td>Sophie CUMBERBATCH</td><td>Bo Barnsley</td><td>55.27</td></tr>
+                    <tr><td class="position">A16</td><td>Francesca Andreea PATU</td><td>Bo Barnsley</td><td>55.28</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Freya READ</td><td>Co Leeds</td><td>56.08</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Ivy TOFT</td><td>Co Leeds</td><td>56.58</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Ruby MEHTA</td><td>Sheffield C</td><td>57.15</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Martha FISCHER-NIXON</td><td>Sheffield C</td><td>57.39</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Eleanor BRADSHAW</td><td>Chapeltown</td><td>58.78</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Hollie STAFFORD</td><td>South Axholm</td><td>59.17</td></tr>
+                    <tr><td class="position">B7</td><td>Phoebe ATKINSON</td><td>South Axholm</td><td>59.60</td></tr>
+                    <tr><td class="position">B8</td><td>Elissia JAMIESON</td><td>Co Leeds</td><td>1:01.10</td></tr>
+                    <tr><td class="position">B9</td><td>Hallie DUCKWORTH</td><td>Bury & Elton</td><td>1:06.45</td></tr>
+                    <tr><td class="position"></td><td>Pippa CONWAY</td><td>Sheffield C</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <h2>11 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Poppy WRIGHT</td><td>Sheffield C</td><td>43.73</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Florence ALESBROOK</td><td>Sheffield C</td><td>43.87</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Jemima PAPP</td><td>Co Leeds</td><td>44.96</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Lillia WATSON</td><td>Co Leeds</td><td>46.23</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Eliza THOMAS</td><td>Co Leeds</td><td>46.63</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Sienna BOUSFIELD-EVANS</td><td>Settle Srays</td><td>47.08</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Kate BARBER</td><td>Chapeltown</td><td>48.72</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Katie LEVER</td><td>Bury & Elton</td><td>49.21</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Emma HOWSE</td><td>Chapeltown</td><td>49.84</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Karina MIHAILOVA</td><td>Co Leeds</td><td>50.14</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Anna KNOX</td><td>Sheffield C</td><td>50.37</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Ida NORTON</td><td>Bo Barnsley</td><td>51.14</td></tr>
+                    <tr><td class="position">B7</td><td>Peggy HOYLE</td><td>Co Leeds</td><td>51.64</td></tr>
+                    <tr><td class="position">B8</td><td>Eva SPAMPINATO</td><td>Co Leeds</td><td>52.89</td></tr>
+                    <tr><td class="position">B9</td><td>Isla WADE</td><td>Co Leeds</td><td>54.20</td></tr>
+                    <tr><td class="position">B10</td><td>Nakai MAKAZA</td><td>Bo Barnsley</td><td>54.59</td></tr>
+                    <tr><td class="position">B11</td><td>Michaela ROUNCE</td><td>Sheffield C</td><td>54.73</td></tr>
+                    <tr><td class="position">B12</td><td>Hollie STRINGER</td><td>Chapeltown</td><td>54.80</td></tr>
+                    <tr><td class="position">B13</td><td>Ella LAWS</td><td>Bo Barnsley</td><td>56.09</td></tr>
+                    <tr><td class="position">B14</td><td>Sydney SMITH</td><td>Sheffield C</td><td>58.76</td></tr>
+                    <tr><td class="position">B15</td><td>Eva MALLABAND</td><td>Settle Srays</td><td>59.67</td></tr>
+                    <tr><td class="position"></td><td>Naya CHIPISA</td><td>Adwick</td><td><span class="dq">DNC</span></td></tr>
+                    <tr><td class="position"></td><td>Alana GRAY</td><td>Bo Barnsley</td><td><span class="dq">DQ SH  1L</span></td></tr>
+                    <tr><td class="position"></td><td>Isla HARRISON</td><td>South Axholm</td><td><span class="dq">DQ SH  1L</span></td></tr>
+                    <tr><td class="position"></td><td>Francesca FURNISS</td><td>Co Leeds</td><td><span class="dq">DQ ST</span></td></tr>
+                </table>
+    </div>
+
+    <h2>12 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Mia ASHWORTH</td><td>Bury & Elton</td><td>40.73</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Darcy FIRTH</td><td>Bo Barnsley</td><td>43.66</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Sorcha LEATHER</td><td>Co Leeds</td><td>43.87</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Quinn ROBERTSON</td><td>Co Leeds</td><td>44.85</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Emily O'KEEFE</td><td>Bo Barnsley</td><td>44.86</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Elise CARTER</td><td>Sheffield C</td><td>45.20</td></tr>
+                    <tr><td class="position">A7</td><td>A STANISZEWSKA-SCONTUS</td><td>Co Leeds</td><td>45.36</td></tr>
+                    <tr><td class="position">A8</td><td>Anabelle NIGHTINGALE</td><td>Bury & Elton</td><td>45.50</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Isabella WHITTAKER</td><td>Chapeltown</td><td>47.91</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Hannah CHUNG</td><td>Sheffield C</td><td>48.63</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Elsa LEWIN</td><td>Adwick</td><td>49.00</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Georgia DENNY</td><td>Bury & Elton</td><td>49.03</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Izzy GRUNDY-MCGRATH</td><td>Bo Barnsley</td><td>49.82</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Poppy HILL</td><td>Bo Barnsley</td><td>50.21</td></tr>
+                    <tr><td class="position">B7</td><td>Evangelina HOOLE</td><td>Bo Barnsley</td><td>50.24</td></tr>
+                    <tr><td class="position">B8</td><td>Eleanor CARR</td><td>Sheffield C</td><td>51.06</td></tr>
+                    <tr><td class="position">B9</td><td>Isobel WOOD</td><td>Spenborough</td><td>51.07</td></tr>
+                    <tr><td class="position">B10</td><td>Matylda KOBALCZYK</td><td>Bo Barnsley</td><td>51.57</td></tr>
+                    <tr><td class="position">B11</td><td>Sofia SHAW</td><td>South Axholm</td><td>52.21</td></tr>
+                    <tr><td class="position">B12</td><td>Paige CABOT</td><td>Bo Barnsley</td><td>52.62</td></tr>
+                    <tr><td class="position">B13</td><td>Arabella PERKINS</td><td>Adwick</td><td>56.79</td></tr>
+                    <tr><td class="position">B14</td><td>Sophie PATERSON</td><td>Chapeltown</td><td>56.94</td></tr>
+                    <tr><td class="position">B15</td><td>Fern ROONEY-DAVIES</td><td>Bo Barnsley</td><td>1:00.98</td></tr>
+                </table>
+    </div>
+
+    <h2>13 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">S &#128293;</td><td>Bella-Maria MINICHIELL</td><td>Sheffield C</td><td>35.90</td></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Miley RICHARDSON</td><td>Co Lincoln P</td><td>37.30</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Charlotte GREAVES</td><td>Bo Barnsley</td><td>41.77</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Lucy MAIDEN</td><td>Sheffield C</td><td>41.81</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Ariadne MARIATHAS</td><td>Chapeltown</td><td>42.74</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Hope HAMMERTON</td><td>Chapeltown</td><td>42.87</td></tr>
+                    <tr><td class="position">A6 &#127941;</td><td>Eden HAMMERTON</td><td>Chapeltown</td><td>43.06</td></tr>
+                    <tr><td class="position">A7</td><td>Elizabeth FALKINGHAM</td><td>Bo Barnsley</td><td>44.01</td></tr>
+                    <tr><td class="position">A8</td><td>Amelia-Mae CLARKSON</td><td>Bury & Elton</td><td>44.27</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Maria Magdalini MAGOUL</td><td>Bo Barnsley</td><td>45.20</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Lauren HAIGH</td><td>Adwick</td><td>45.22</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Eva LITVIN</td><td>Adwick</td><td>45.51</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Evie STEWART</td><td>Bo Barnsley</td><td>45.81</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Maizie DUCKWORTH</td><td>Bury & Elton</td><td>46.57</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Isabelle ARMITAGE</td><td>Spenborough</td><td>47.12</td></tr>
+                    <tr><td class="position">B7</td><td>Emily GRICE</td><td>Adwick</td><td>47.45</td></tr>
+                    <tr><td class="position">B8</td><td>Matilda HOPE</td><td>Bo Barnsley</td><td>49.61</td></tr>
+                    <tr><td class="position">B9</td><td>Olivia LAWSON</td><td>Bo Barnsley</td><td>50.13</td></tr>
+                    <tr><td class="position">B10</td><td>Holly BARNES</td><td>Bo Barnsley</td><td>50.65</td></tr>
+                    <tr><td class="position">B11</td><td>Olivia WILSON</td><td>Adwick</td><td>51.54</td></tr>
+                    <tr><td class="position">B12</td><td>Eliza MALICKI</td><td>Bo Barnsley</td><td>52.05</td></tr>
+                    <tr><td class="position">B13</td><td>Ivy GIBSON</td><td>Settle Srays</td><td>52.66</td></tr>
+                    <tr><td class="position">B14</td><td>Isla SCHOFIELD</td><td>Sheffield C</td><td>52.81</td></tr>
+                    <tr><td class="position"></td><td>Emily APPLETON</td><td>Bo Barnsley</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <h2>14 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Esme BROOK</td><td>Sheffield C</td><td>38.02</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Bailey GRAHAM</td><td>Settle Srays</td><td>38.92</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Olivia BYRNE</td><td>Bo Barnsley</td><td>39.65</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Hannah SLADE</td><td>Chapeltown</td><td>42.31</td></tr>
+                    <tr><td class="position">A5 &#127941;</td><td>Eva LONGLEY</td><td>Adwick</td><td>42.96</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Rosie HAIGH</td><td>Sheffield C</td><td>44.20</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Lily MELLOR</td><td>Sheffield C</td><td>44.30</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Lexie BARBER</td><td>Chapeltown</td><td>44.32</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Amy BREWSTER</td><td>Adwick</td><td>44.88</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Esme PEARSON</td><td>Bo Barnsley</td><td>45.47</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Amelia CHADWICK</td><td>Chapeltown</td><td>45.67</td></tr>
+                    <tr><td class="position">B7</td><td>Hannah POWELL</td><td>Sheffield C</td><td>48.22</td></tr>
+                    <tr><td class="position">B8</td><td>Erin HELLEWELL</td><td>Bo Barnsley</td><td>48.31</td></tr>
+                    <tr><td class="position">B9</td><td>Lexie PATERSON</td><td>Adwick</td><td>48.53</td></tr>
+                    <tr><td class="position">B10</td><td>Lydia STATHER</td><td>Bo Barnsley</td><td>48.68</td></tr>
+                    <tr><td class="position">B11</td><td>Olive GILPIN</td><td>Bury & Elton</td><td>48.70</td></tr>
+                    <tr><td class="position">B12</td><td>Isla NEARY</td><td>Bury & Elton</td><td>51.47</td></tr>
+                </table>
+    </div>
+
+    <h2>15/16 Yrs Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Millie HERBERT</td><td>Bo Barnsley</td><td>41.19</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Truly POSTLETHWAITE</td><td>Sutton</td><td>41.83</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Ava WEBB</td><td>Sheffield C</td><td>41.90</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Rebekah JONES</td><td>Bo Barnsley</td><td>43.23</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Emily BRANCHFLOWER</td><td>Bury & Elton</td><td>43.83</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Lacey RICHARDSON</td><td>Bo Barnsley</td><td>43.84</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Tia HAGON-BEDWELL</td><td>Sheffield C</td><td>44.50</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Isabelle CUMBERBATCH</td><td>Bo Barnsley</td><td>44.73</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Maisie BENNETT</td><td>Chapeltown</td><td>45.72</td></tr>
+                    <tr><td class="position">B7</td><td>Matilda HARRISON</td><td>Sheffield C</td><td>46.62</td></tr>
+                    <tr><td class="position">B8</td><td>Miley ROBERTS</td><td>Spenborough</td><td>48.51</td></tr>
+                    <tr><td class="position">B9</td><td>Ellie Grace DEARMAN</td><td>Adwick</td><td>48.74</td></tr>
+                    <tr><td class="position">B10</td><td>Jessica MCLEAN</td><td>Bo Barnsley</td><td>54.46</td></tr>
+                    <tr><td class="position">B11</td><td>Isabella HARRISON</td><td>Adwick</td><td>56.22</td></tr>
+                    <tr><td class="position"></td><td>Charley HARWOOD</td><td>Bury & Elton</td><td><span class="dq">DNC</span></td></tr>
+                </table>
+    </div>
+
+    <h2>17 Yrs/Over Age Group</h2>
+    <div class="results-container">
+                <table>
+                    <tr><th>Position</th><th>Name</th><th>Club</th><th>Time</th></tr>
+                    <tr><td class="position">A1 &#127941;</td><td>Yala ARAUJO</td><td>Sheffield C</td><td>39.14</td></tr>
+                    <tr><td class="position">A2 &#127941;</td><td>Poppy PEARSON</td><td>Bo Barnsley</td><td>39.18</td></tr>
+                    <tr><td class="position">A3 &#127941;</td><td>Jessica LILLEY</td><td>Knottingley</td><td>39.67</td></tr>
+                    <tr><td class="position">A4 &#127941;</td><td>Grace FORD</td><td>Bo Barnsley</td><td>39.95</td></tr>
+                    <tr><td class="position">B1 &#127941;</td><td>Isla CARTER</td><td>Sheffield C</td><td>41.42</td></tr>
+                    <tr><td class="position">B2 &#127941;</td><td>Lily O'BRIEN</td><td>Bo Barnsley</td><td>42.78</td></tr>
+                    <tr><td class="position">B3 &#127941;</td><td>Evelyn MCDERMOTT</td><td>Spenborough</td><td>43.48</td></tr>
+                    <tr><td class="position">B4 &#127941;</td><td>Elisah GOWARD</td><td>Spenborough</td><td>44.87</td></tr>
+                    <tr><td class="position">B5 &#127941;</td><td>Elena STANDEVEN</td><td>Bo Barnsley</td><td>48.60</td></tr>
+                    <tr><td class="position">B6 &#127941;</td><td>Alice O'KEEFE</td><td>Bo Barnsley</td><td>49.85</td></tr>
+                </table>
+    </div>
+
+    <script>
+        function searchResults() {
+            const searchTerm = document.getElementById('searchBox').value.trim().toLowerCase();
+            const searchInfo = document.getElementById('searchInfo');
+            const rows = document.querySelectorAll('.results-container table tr');
+            let matchCount = 0;
+
+            rows.forEach(row => {
+                row.classList.remove('highlight');
+
+                if (!searchTerm) {
+                    return;
+                }
+
+                const cells = row.querySelectorAll('td');
+                if (cells.length < 3) {
+                    return;
+                }
+
+                const name = cells[1].textContent.toLowerCase();
+                const club = cells[2].textContent.toLowerCase();
+
+                if (name.includes(searchTerm) || club.includes(searchTerm)) {
+                    row.classList.add('highlight');
+                    matchCount++;
+                }
+            });
+
+            if (!searchTerm) {
+                searchInfo.textContent = 'Type to search and highlight results';
+            } else if (matchCount === 0) {
+                searchInfo.textContent = 'No matching results found';
+            } else if (matchCount === 1) {
+                searchInfo.textContent = 'Found 1 matching result';
+            } else {
+                searchInfo.textContent = `Found ${matchCount} matching results`;
+            }
+        }
+    </script>
+</body>
+</html>
