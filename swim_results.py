@@ -494,10 +494,15 @@ def classify_swimmers(event_data: Dict) -> Dict:
                 classified[age]['dq'].append(swimmer)
             elif cutoffs and swimmer['time_seconds'] is not None:
                 a_cutoff, b_cutoff = cutoffs
-                
-                if swimmer['time_seconds'] < a_cutoff:
+                # Compare in integer hundredths of a second to avoid IEEE-754 float drift
+                # (e.g. 1:08.21 becoming 68.21000000000001 > 68.21).
+                swimmer_cs = round(swimmer['time_seconds'] * 100)
+                a_cs = round(a_cutoff * 100)
+                b_cs = round(b_cutoff * 100)
+
+                if swimmer_cs < a_cs:
                     classified[age]['speeding'].append(swimmer)
-                elif swimmer['time_seconds'] <= b_cutoff:
+                elif swimmer_cs < b_cs:
                     classified[age]['a_grade'].append(swimmer)
                 else:
                     classified[age]['b_grade'].append(swimmer)
